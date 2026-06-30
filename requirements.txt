@@ -1,0 +1,41 @@
+# Core dependencies for running ORBIT evaluations and reproducing the analyses.
+# Install with: pip install -r requirements.txt
+
+# Deep learning / model zoo
+torch
+torchvision
+timm
+open_clip_torch
+
+# Data, numerics, and result I/O (feather files in outputs/)
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+
+# Plotting / notebooks
+matplotlib
+seaborn
+jupyter
+
+# Datasets, utilities, and CLI
+Pillow
+lmdb
+gdown
+six
+requests
+tqdm
+tabulate
+fire
+aiofiles
+oslo.concurrency
+
+# ------------------------------------------------------------------
+# Optional extras (only needed for specific models or analyses):
+#   pip install git+https://github.com/openai/CLIP.git   # OpenAI CLIP variants
+#   pip install diffusers                                 # Stable Diffusion model
+#   pip install scikit-image                              # some model preprocessing
+#   pip install bioinfokit                                # one statistics plot in plotter.py
+#   pip install tensorflow keras                          # TensorFlow/Keras BagNet wrapper
+# ------------------------------------------------------------------
